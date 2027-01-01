@@ -18,6 +18,8 @@ from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from .api import StreamitterApi, StreamitterError, StreamitterNotFound, list_slug
 from .const import CONF_LIST, DOMAIN
 
+EXAMPLE_LIST_URL = "https://streamitter.com/list/my-favorites"
+
 
 def _schema(current: str) -> vol.Schema:
     """The form: one optional field for the link of a shared list."""
@@ -65,7 +67,10 @@ class StreamitterConfigFlow(ConfigFlow, domain=DOMAIN):
                 )
 
         return self.async_show_form(
-            step_id="user", data_schema=_schema(typed), errors=errors
+            step_id="user",
+            data_schema=_schema(typed),
+            errors=errors,
+            description_placeholders={"example": EXAMPLE_LIST_URL},
         )
 
     @staticmethod
@@ -91,5 +96,8 @@ class StreamitterOptionsFlow(OptionsFlow):
                 return self.async_create_entry(data={CONF_LIST: slug})
 
         return self.async_show_form(
-            step_id="init", data_schema=_schema(typed), errors=errors
+            step_id="init",
+            data_schema=_schema(typed),
+            errors=errors,
+            description_placeholders={"example": EXAMPLE_LIST_URL},
         )

@@ -8,7 +8,7 @@
           "list": "Gedeelde lijst (optioneel)"
         },
         "data_description": {
-          "list": "Bijvoorbeeld https://streamitter.com/list/my-favorites"
+          "list": "Bijvoorbeeld {example}"
         }
       }
     },
@@ -30,7 +30,7 @@
           "list": "Gedeelde lijst (optioneel)"
         },
         "data_description": {
-          "list": "Bijvoorbeeld https://streamitter.com/list/my-favorites"
+          "list": "Bijvoorbeeld {example}"
         }
       }
     },

@@ -8,7 +8,7 @@
           "list": "Shared list (optional)"
         },
         "data_description": {
-          "list": "For example https://streamitter.com/list/my-favorites"
+          "list": "For example {example}"
         }
       }
     },
@@ -30,7 +30,7 @@
           "list": "Shared list (optional)"
         },
         "data_description": {
-          "list": "For example https://streamitter.com/list/my-favorites"
+          "list": "For example {example}"
         }
       }
     },
