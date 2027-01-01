@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Streamitter",
+        "description": "Höre Live-Radio von Streamitter auf deinen Lautsprechern und Bildschirmen. Optional: Füge den Link einer geteilten Liste von Streamitter ein (zum Beispiel deine Favoriten), um sie als ersten Ordner zu sehen.",
+        "data": {
+          "list": "Geteilte Liste (optional)"
+        },
+        "data_description": {
+          "list": "Zum Beispiel https://streamitter.com/list/my-favorites"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Keine Verbindung zu Streamitter. Versuche es gleich noch einmal.",
+      "invalid_list": "Das ist kein Link zu einer Liste auf Streamitter.",
+      "list_not_found": "Diese Liste gibt es auf Streamitter nicht."
+    },
+    "abort": {
+      "single_instance_allowed": "Streamitter ist bereits hinzugefügt."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Streamitter",
+        "description": "Ändere oder entferne die geteilte Liste, die als erster Ordner angezeigt wird.",
+        "data": {
+          "list": "Geteilte Liste (optional)"
+        },
+        "data_description": {
+          "list": "Zum Beispiel https://streamitter.com/list/my-favorites"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Keine Verbindung zu Streamitter. Versuche es gleich noch einmal.",
+      "invalid_list": "Das ist kein Link zu einer Liste auf Streamitter.",
+      "list_not_found": "Diese Liste gibt es auf Streamitter nicht."
+    }
+  }
+}

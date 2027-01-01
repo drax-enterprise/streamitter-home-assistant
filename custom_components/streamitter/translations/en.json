@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Streamitter",
+        "description": "Listen to live radio from Streamitter on your speakers and screens. Optional: paste the link of a shared list from Streamitter (for example your favorites) to see it as the first folder.",
+        "data": {
+          "list": "Shared list (optional)"
+        },
+        "data_description": {
+          "list": "For example https://streamitter.com/list/my-favorites"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to Streamitter. Try again in a moment.",
+      "invalid_list": "That is not a link to a Streamitter list.",
+      "list_not_found": "This list does not exist on Streamitter."
+    },
+    "abort": {
+      "single_instance_allowed": "Streamitter is already added."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Streamitter",
+        "description": "Change or remove the shared list that is shown as the first folder.",
+        "data": {
+          "list": "Shared list (optional)"
+        },
+        "data_description": {
+          "list": "For example https://streamitter.com/list/my-favorites"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to Streamitter. Try again in a moment.",
+      "invalid_list": "That is not a link to a Streamitter list.",
+      "list_not_found": "This list does not exist on Streamitter."
+    }
+  }
+}

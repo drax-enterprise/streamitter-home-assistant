@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Streamitter",
+        "description": "Luister naar live radio van Streamitter op je speakers en schermen. Optioneel: plak de link van een gedeelde lijst van Streamitter (bijvoorbeeld je favorieten) om die als eerste map te zien.",
+        "data": {
+          "list": "Gedeelde lijst (optioneel)"
+        },
+        "data_description": {
+          "list": "Bijvoorbeeld https://streamitter.com/list/my-favorites"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbinden met Streamitter lukt niet. Probeer het zo meteen opnieuw.",
+      "invalid_list": "Dat is geen link naar een lijst op Streamitter.",
+      "list_not_found": "Deze lijst bestaat niet op Streamitter."
+    },
+    "abort": {
+      "single_instance_allowed": "Streamitter is al toegevoegd."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Streamitter",
+        "description": "Wijzig of verwijder de gedeelde lijst die als eerste map wordt getoond.",
+        "data": {
+          "list": "Gedeelde lijst (optioneel)"
+        },
+        "data_description": {
+          "list": "Bijvoorbeeld https://streamitter.com/list/my-favorites"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbinden met Streamitter lukt niet. Probeer het zo meteen opnieuw.",
+      "invalid_list": "Dat is geen link naar een lijst op Streamitter.",
+      "list_not_found": "Deze lijst bestaat niet op Streamitter."
+    }
+  }
+}

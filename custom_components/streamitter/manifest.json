@@ -1,0 +1,18 @@
+{
+  "domain": "streamitter",
+  "name": "Streamitter",
+  "codeowners": [
+    "@jhodister"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "media_source"
+  ],
+  "documentation": "https://streamitter.com",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/drax-enterprise/streamitter-home-assistant/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}
